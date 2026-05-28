@@ -1,0 +1,6 @@
+{
+  "name": "CandleAI",
+  "description": "An advanced full-stack market forecasting pipeline powered by the Kronos production inference engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
