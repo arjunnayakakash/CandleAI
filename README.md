@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/7e50114b-c24d-413b-b815-e31f329d329f
+View your app in AI Studio: [https://ai.studio/apps/7e50114b-c24d-413b-b815-e31f329d329f](https://candleai-56708922610.us-west2.run.app/)
 
 ## Run Locally
 
